@@ -49,9 +49,9 @@ function selectBilling(period) {
   const label = document.querySelector('#plan-period');
   const note = document.querySelector('#billing-note');
   const saving = document.querySelector('#annual-saving');
-  renderBillingPrice(yearly ? 4000 : 500);
+  renderBillingPrice(yearly ? 5990 : 790);
   if (label) label.textContent = yearly ? '₽ / год' : '₽ / месяц';
-  if (note) note.textContent = yearly ? '333 ₽ в месяц при оплате за год' : 'Оплата каждый месяц';
+  if (note) note.textContent = yearly ? '499 ₽ в месяц при оплате за год' : 'Оплата каждый месяц';
   if (saving) saving.hidden = !yearly;
   billingButtons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.billing === period)));
   if (billingSwitch) {
